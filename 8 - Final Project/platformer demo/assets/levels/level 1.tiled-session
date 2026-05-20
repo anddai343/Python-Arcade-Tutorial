@@ -1,0 +1,64 @@
+{
+    "activeFile": "level 1.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/SMW_tileset.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/enemies.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/spritesheet_enemies.tsx": {
+            "scaleInDock": 0.2,
+            "scaleInEditor": 1
+        },
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/spritesheet_tiles.tsx": {
+            "scaleInDock": 0.2,
+            "scaleInEditor": 1
+        },
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/tiles 2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "level 1.tmx": {
+            "scale": 0.125,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 3052,
+                "y": 1860
+            }
+        },
+        "level 2.tmx": {
+            "scale": 0.16822916666666668,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 2071.5789473684204,
+                "y": 1459.3188854489165
+            }
+        }
+    },
+    "last.imagePath": "C:/Users/andre/Downloads/pygame tutorial/assets/spritesheets",
+    "openFiles": [
+        "level 1.tmx"
+    ],
+    "project": "level 1.tiled-project",
+    "recentFiles": [
+        "level 1.tmx",
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/tiles 2.tsx",
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/spritesheet_tiles.tsx",
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/spritesheet_enemies.tsx",
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/SMW_tileset.tsx",
+        "C:/Users/andre/Downloads/pygame tutorial/assets/tilesets/enemies.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.margin": 0,
+    "tileset.tileSize": {
+        "height": 64,
+        "width": 64
+    }
+}
